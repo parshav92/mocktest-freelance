@@ -12,7 +12,7 @@ interface HeroSectionProps {
 
 const HeroSection = ({
     heading = "Welcome To Selectorial",
-    subheading = "Most Trusted Selective Test Preparation Platform. Transform your educational aspirations into reality with personalized guidance, expert mentorship, and proven strategies for success.",
+    subheading = "Most trusted Selective Test prep platform. Unlimited full-length timed mock exams with detailed explanations, tracking your child’s strengths, weaknesses, and progress for measurable results.",
     primaryButtonText = "Free Trial",
     secondaryButtonText = "Subscription Plan",
 }: HeroSectionProps) => {

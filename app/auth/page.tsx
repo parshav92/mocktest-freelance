@@ -287,11 +287,11 @@ function AuthPageInner() {
                     <div className="relative z-10 flex flex-col justify-center px-12 lg:px-16 xl:px-20">
                         <div className="max-w-md">
                             <Image
-                                src="/selectorial_logo.png"
+                                src="/logo.webp"
                                 alt="Selectorial"
                                 width={1024}
                                 height={925}
-                                className="h-14 w-auto rounded-lg object-contain mb-8 drop-shadow-lg"
+                                className="h-10 w-auto rounded-lg object-contain "
                                 priority
                             />
                             <h1

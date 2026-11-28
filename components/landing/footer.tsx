@@ -14,7 +14,7 @@ const footerLinks = {
             },
             {
                 label: "Instagram:",
-                href: "https://www.instagram.com/selectorialselective",
+                href: "https://www.instagram.com/selectorial_nsw",
             },
         ],
     },
@@ -93,7 +93,7 @@ const Footer = ({
                             className="inline-flex items-center gap-2.5 mb-6"
                         >
                             <Image
-                                src="/selectorial_logo.png"
+                                src="/logo.webp"
                                 alt="Selectorial"
                                 width={1024}
                                 height={925}

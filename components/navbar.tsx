@@ -64,20 +64,20 @@ const Navbar = () => {
                             : "bg-transparent",
                     )}
                 >
-                    <Link
+                    {/* <Link
                         href="/"
                         className="flex shrink-0 items-center"
                         aria-label="Selectorial home"
                     >
                         <Image
-                            src="/selectorial_logo.png"
+                            src="/logo.webp"
                             alt="Selectorial"
                             width={1024}
                             height={925}
                             className="h-10 w-auto rounded-md object-contain"
                             priority
                         />
-                    </Link>
+                    </Link> */}
 
                     {/* Mobile Menu Toggle - Now on the right */}
                     <button
