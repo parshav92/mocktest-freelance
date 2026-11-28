@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Mail, Phone, MapPin } from "lucide-react";
+import { Mail, MapPin, Facebook, Instagram, ArrowUpRight } from "lucide-react";
 
 const footerLinks = {
     socialMedia: {
@@ -31,17 +31,18 @@ const footerLinks = {
         links: [
             {
                 label: "NSW Dept of Education – Selective High Schools",
-                href: "https://education.nsw.gov.au/schooling/parents-and-carers/going-to-school/enrolment/selective-high-schools",
+                href: "https://education.nsw.gov.au/schooling/parents-and-carers/choosing-a-school-setting/selective-high-schools",
                 external: true,
+                target: "_blank",
             },
             {
                 label: "Selective Schools Placement Test",
-                href: "https://education.nsw.gov.au/schooling/parents-and-carers/going-to-school/enrolment/selective-high-schools/year-7",
+                href: "https://education.nsw.gov.au/schooling/parents-and-carers/choosing-a-school-setting/selective-high-schools/placement-test",
                 external: true,
             },
             {
                 label: "Application Process",
-                href: "https://education.nsw.gov.au/schooling/parents-and-carers/going-to-school/enrolment/selective-high-schools/year-7/how-to-apply",
+                href: "https://education.nsw.gov.au/schooling/parents-and-carers/choosing-a-school-setting/selective-high-schools/application-process",
                 external: true,
             },
         ],
@@ -129,17 +130,33 @@ const Footer = ({
                         </h4>
                         <ul className="space-y-3">
                             {[
-                                { label: "Email", href: `mailto:${email}` },
-                                { label: "Facebook", href: facebookUrl },
-                                { label: "Instagram", href: instagramUrl },
-                            ].map((link) => (
-                                <li key={link.label}>
-                                    <Link
-                                        href={link.href}
-                                        className="text-sm text-black-400 hover:text-sky-400 transition-colors hover:scale-[0.97] inline-block"
+                                {
+                                    label: "Email",
+                                    href: `mailto:${email}`,
+                                    Icon: Mail,
+                                },
+                                {
+                                    label: "Facebook",
+                                    href: facebookUrl,
+                                    Icon: Facebook,
+                                },
+                                {
+                                    label: "Instagram",
+                                    href: instagramUrl,
+                                    Icon: Instagram,
+                                },
+                            ].map(({ label, href, Icon }) => (
+                                <li key={label}>
+                                    <a
+                                        href={href}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="group inline-flex items-center gap-2 text-sm text-black-400 hover:text-sky-400 transition-colors"
                                     >
-                                        {link.label}
-                                    </Link>
+                                        <Icon className="w-4 h-4 shrink-0" />
+                                        <span>{label}</span>
+                                        <ArrowUpRight className="w-3.5 h-3.5 shrink-0 opacity-50 group-hover:opacity-100 transition-opacity" />
+                                    </a>
                                 </li>
                             ))}
                         </ul>
