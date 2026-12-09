@@ -14,10 +14,36 @@ const inter = Inter({
     variable: "--font-inter",
 });
 
+const siteUrl = "https://www.selectorial.com.au";
+const siteTitle = "Selectorial | NSW Selective Test Practice";
+const siteDescription =
+    "Most trusted Selective Test prep platform. Unlimited full-length timed mock exams with detailed explanations, tracking your child’s strengths, weaknesses, and progress for measurable results.";
+
 export const metadata: Metadata = {
-    title: "Selectorial | NSW Selective Test Practice",
-    description:
-        "Most trusted Selective Test prep platform. Unlimited full-length timed mock exams with detailed explanations, tracking your child’s strengths, weaknesses, and progress for measurable results.",
+    metadataBase: new URL(siteUrl),
+    title: siteTitle,
+    description: siteDescription,
+    openGraph: {
+        title: siteTitle,
+        description: siteDescription,
+        url: siteUrl,
+        siteName: "Selectorial",
+        type: "website",
+        images: [
+            {
+                url: "/og-image.jpg",
+                width: 500,
+                height: 500,
+                alt: "Selectorial",
+            },
+        ],
+    },
+    twitter: {
+        card: "summary",
+        title: siteTitle,
+        description: siteDescription,
+        images: ["/og-image.jpg"],
+    },
 };
 
 export default function RootLayout({

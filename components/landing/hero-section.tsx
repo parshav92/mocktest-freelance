@@ -176,25 +176,25 @@ const HeroSection = ({
                             <div className="p-6 space-y-4">
                                 <div className="space-y-2">
                                     <div className="text-sm font-medium text-slate-700">
-                                        Q1. What is the capital of France?
+                                        Q1. Find the value of (40 – 16) ÷ 8 + 3 * (4 + 5 * 2)?
                                     </div>
                                     <div className="space-y-1.5 pl-4">
                                         <div className="flex items-center gap-2">
                                             <div className="w-3.5 h-3.5 rounded-full border-2 border-slate-300"></div>
                                             <span className="text-sm text-slate-600">
-                                                London
+                                                45
                                             </span>
                                         </div>
                                         <div className="flex items-center gap-2">
                                             <div className="w-3.5 h-3.5 rounded-full border-2 border-sky-500 bg-sky-500"></div>
                                             <span className="text-sm text-slate-900 font-medium">
-                                                Paris
+                                                35
                                             </span>
                                         </div>
                                         <div className="flex items-center gap-2">
                                             <div className="w-3.5 h-3.5 rounded-full border-2 border-slate-300"></div>
                                             <span className="text-sm text-slate-600">
-                                                Berlin
+                                                25
                                             </span>
                                         </div>
                                     </div>
