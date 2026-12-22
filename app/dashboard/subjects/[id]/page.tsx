@@ -439,14 +439,14 @@ export default function ManageSubjectPage() {
                             </Button>
 
                             {/* Total */}
-                            {quotaRows.length > 0 && (
+                            {/* {quotaRows.length > 0 && (
                                 <div className="flex items-center justify-between pt-2 border-t">
                                     <span className="text-sm text-zinc-500">Total quota count</span>
                                     <span className="font-semibold text-zinc-800">
                                         {quotaTotal}
                                     </span>
                                 </div>
-                            )}
+                            )} */}
 
                             {/* Helper note */}
                             <p className="text-xs text-zinc-400 leading-relaxed">
