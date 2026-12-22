@@ -194,7 +194,7 @@ function AuthPageInner() {
         setIsLoading(true);
         setError(null);
 
-        const callbackBase = `${process.env.NEXT_PUBLIC_SITE_URL || window.location.origin}/auth/callback`;
+        const callbackBase = `${window.location.origin}/auth/callback`;
         const callbackUrl =
             redirectTo !== "/dashboard"
                 ? `${callbackBase}?redirect=${encodeURIComponent(redirectTo)}`
